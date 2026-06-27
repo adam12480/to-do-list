@@ -8,7 +8,9 @@ function addTask() {
     }
 
     let li = document.createElement("li");
-    li.textContent = task;
+    let span = document.createElement("span");
+    span.className = "task";
+    span.textContent = task;
 
     let button = document.createElement("button");
     button.textContent = "O'chirish";
@@ -17,6 +19,7 @@ function addTask() {
         li.remove();
     };
 
+    li.appendChild(span);
     li.appendChild(button);
 
     document.getElementById("taskList").appendChild(li);

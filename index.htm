@@ -4,13 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>To Do List</title>
+
+    <style>
+        li {
+            margin: 10px 0;
+        }
+
+        .task {
+            margin-right: 10px;
+        }
+    </style>
 </head>
 <body>
 
     <h1>To Do List</h1>
 
-    <input type="text" id="taskInput" placeholder="Vazifa kiriting">
-    <button onclick="addTask()">Qo'shish</button>
+    <input
+        type="text"
+        id="taskInput"
+        placeholder="Vazifa kiriting"
+    >
+
+    <button onclick="addTask()">
+        Qo'shish
+    </button>
 
     <ul id="taskList"></ul>
 
